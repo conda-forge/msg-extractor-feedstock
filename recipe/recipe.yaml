@@ -35,6 +35,7 @@ requirements:
     - easygui
     - msoffcrypto-tool
     - pcodedmp
+    - tinycss2
     - pyparsing >=2.1.0,<3
 
 tests:
