@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: msg-extractor
-  version: "0.58.3"
+  version: "0.59.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/e/extract-msg/extract_msg-${{ version }}.tar.gz
-  sha256: 2033871f1e6d475d82e7b726d3ec15c92bccff46094015d60f4d4dbfeadeb44b
+  sha256: 0f6aa330978d83f189aa09ee24f082562751f5f41358844511f90232eeb72e80
 
 build:
   number: 0
